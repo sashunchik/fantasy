@@ -1,0 +1,279 @@
+/* General Styles */
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    background-image: url('https://example.com/magic-background.jpg'); /* Placeholder for a fantasy background */
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ffd700;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px #000;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #ccc;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+main {
+    max-width: 70%;
+    margin: 20px auto 20px 20px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    float: left;
+    width: calc(100% - 320px);
+}
+
+aside {
+    float: right;
+    width: 280px;
+    margin: 20px 20px 20px 0;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+#incantation {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #ffd700;
+    border-bottom: 1px solid #ffd700;
+    padding-bottom: 10px;
+    font-size: 2em;
+}
+
+h3 {
+    color: #ff4500;
+    font-size: 1.5em;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+li {
+    margin-bottom: 20px;
+}
+
+.spell {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid #ffd700;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    background-image: linear-gradient(135deg, #333 0%, #555 100%);
+    color: #f0f0f0;
+}
+
+.spell h3 {
+    margin-top: 0;
+    color: #ff4500;
+    text-align: center;
+    font-size: 1.4em;
+}
+
+.spell p {
+    font-size: 0.9em;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.spell table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.8em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    background-color: #333;
+    color: #ffd700;
+}
+
+td {
+    background-color: #222;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+    nav li {
+        display: block;
+        margin: 10px 0;
+    }
+    main {
+        float: none;
+        width: auto;
+        margin: 20px auto;
+        padding: 10px;
+    }
+    aside {
+        float: none;
+        width: auto;
+        margin: 20px auto;
+        padding: 10px;
+    }
+    table {
+        font-size: 0.9em;
+    }
+}
+
+/* Spell Card Styles - Baseball Card Look */
+.spell-card {
+    width: 300px;
+    background-color: #f5f5dc; /* Beige/off-white like old cards */
+    border: 2px solid #000;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin: 20px;
+    padding: 15px;
+    font-family: 'Times New Roman', serif;
+    color: #000;
+    display: inline-block;
+    vertical-align: top;
+    position: relative;
+    overflow: hidden;
+}
+
+.spell-card .header {
+    text-align: center;
+    border-bottom: 1px solid #000;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.spell-card .book {
+    font-size: 0.8em;
+    font-style: italic;
+    color: #555;
+}
+
+.spell-card .title {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.spell-card .description {
+    font-size: 0.9em;
+    margin: 10px 0;
+}
+
+.spell-card .stats, .spell-card .area {
+    margin: 10px 0;
+}
+
+.spell-card .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.spell-card .row div:first-child {
+    font-weight: bold;
+    flex: 1;
+}
+
+.spell-card .row div:last-child {
+    flex: 1;
+    text-align: right;
+}
+
+.spell-card .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #000;
+}
+
+.spell-card .cost {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.spell-card .qr img {
+    width: 50px;
+    height: 50px;
+}
+
+/* Spell cards wrapper for side-by-side layout */
+.spell-cards-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}

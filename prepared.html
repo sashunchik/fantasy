@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Magic book</h1>
+        <p>A collection of magical spells and incantations</p>
+        <div id="shared-nav"></div>
+    </header>
+    <main>
+        <section id="spells">
+            <h2>Spells</h2>
+            <div class="spell-cards-wrapper">
+                <div class="spell-card-placeholder"></div>
+                <div class="spell-card-placeholder"></div>
+            </div>
+        </section>
+        <section id="incantations">
+            <h2>Incantations</h2>
+            <ul>
+                <li><div id="incantation">
+                    <h3>Abra Kadabra</h3>
+                    <p>A classic incantation used to invoke magical effects.</p>
+                </div></li>
+                <li><div id="incantation">
+                    <h3>Hocus Pocus</h3>
+                    <p>A playful incantation often used in children's magic shows.</p>
+                </div></li>
+            </ul>
+        </section>
+    </main>
+    <div id="shared-aside"></div>
+    <script src="load-aside.js"></script>
+    <script src="load-nav.js"></script>
+    <script src="load-spell-card.js"></script>
+</body>
+</html>
